@@ -9,3 +9,4 @@
 8. Once the item is claimed, both the owner of the item and the person who claimed it will be added to a chat in the messages screen, which can be navigated to using the messages icon button in the navbar
 9. The two users will then communicate until the item is successfully picked up by the non-owner and then the user will end the chat
 * [Wireframes](https://www.figma.com/design/a5CyUfmxRj6rWRUCfJC9J3/CSC-305-CurbAlert!?node-id=14-81&t=WKKbFZ6sZ9oUJ72H-1)
+* TODO: Describe how each screen flows into the other
